@@ -1,5 +1,3 @@
-# Contributing
-
 Thank you so much for any and all contributions!
 
 ## Code Style
