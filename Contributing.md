@@ -9,4 +9,4 @@ Will update with a full code style guide here but for now just be mindful of nam
 Please add any new features or fixes to a new branch, then make a pull request to the staging branch, this will be were I do manual testing and such before merging it into the main branch and creating a new release.
 
 ## Branches
-Try to keep branches named like `my-new-feature`, and always pull from staging before making any changes to your branch.
+Try to keep branches named like `my-new-feature`, and always pull from staging before making any changes to your branch and before you make a pull request.
